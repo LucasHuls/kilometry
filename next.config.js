@@ -15,7 +15,7 @@ const path = require('path')
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'standalone',
-  serverExternalPackages: ['node-cron', 'resend'],
+  serverExternalPackages: ['exceljs', 'node-cron', 'resend'],
   webpack: (config, { nextRuntime }) => {
     // instrumentation.ts also compiles for the edge runtime, which can't bundle
     // node-cron/resend's node: built-ins. Keep the scheduler out of that build.
